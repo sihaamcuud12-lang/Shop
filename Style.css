@@ -1,27 +1,18 @@
-body{
-  background-color: white;
-  font-weight: bold;
-}
-header{
-  background-color: blueviolet;
-  color: #000;
-}
-nav{
-  color: darkblue;
-}
-h2{
-  background-color: mediumvioletred;
-}
-dl{
-  color: darkmagenta;
-}
-p{
-  color: black;
-}
-dl{
-  color: darkmagenta;
+.container{
+  width: 85%;
+  margin: auto;
 }
 
+.card{
+  width: 400px;
+  padding: 20px 40px;
+  border: 2px solid #333333;
+  border-radius: 12;
+  box-shadow: 5px 5px 10px lightpink;
+  margin: 0 auto;
+}
 
-
-
+.card h2{
+  text-shadow: 2px 2px 5px grey;
+  
+}

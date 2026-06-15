@@ -1,18 +1,51 @@
-.container{
-  width: 85%;
-  margin: auto;
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: darkseagreen;
+    color: #333;
 }
 
-.card{
-  width: 400px;
-  padding: 20px 40px;
-  border: 2px solid #333333;
-  border-radius: 12;
-  box-shadow: 5px 5px 10px lightpink;
-  margin: 0 auto;
+header {
+    background-color: #004085;
+    color: white;
+    padding: 30px;
+    font-weight: bolder;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    
+}
+nav {
+    background-color: grey;
+    padding: 20px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    display: inline-block;
+    
 }
 
-.card h2{
-  text-shadow: 2px 2px 5px grey;
-  
+
+
+
+.main-column {
+    flex: 70%;
+    padding: 25px;
+    background-color: pink;
+    margin-left: 110px;
+    border-radius: 8px;
+    font-weight: bolder;
+    border-left: 4px solid#003065;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
 }
+
+.side-column {
+    flex: 25%;
+    padding: 25px;
+    background-color: deepskyblue;
+    border-radius: 8px;
+    border-left: 4px solid #004085;
+
+}
+
+    

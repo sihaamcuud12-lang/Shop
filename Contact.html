@@ -1,61 +1,110 @@
 <!DOCTYPE html>
-<html>
+<html lang="so">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio-kayga - Xiriirka</title>
+    <link rel="stylesheet" href="../css/style.css">
     <style>
+    footer {
+        font-weight: bolder ;
+        color: navy ;
+    }
     
-     div, fooder,p{
-          color: mediumblue;
-          font-weight: bold;
-      }
-      title{
-          color: hotpink;
-      }
-      h1{
-          font-weight: bold;
-          font-style: italic;
-          text-transform: uppercase;
-          text-transform: lowercase;
-          
-      }
-      div,footer,p{
-          line-height: 25px;
-          text-indent: 20px;
-      }
-     
-        
+        .contact-box {
+            background-color: white;
+            padding: 40px;
+            font-weight: bolder ;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+            border-top: 5px solid #004085;
+            text-align: center;
+        }
+        .contact-method {
+            margin: 25px 0;
+            padding: 15px;
+            background-color: #f1f8ff;
+            border-radius: 6px;
+            border-left: 4px solid #004085;
+        }
+        .contact-method h3 {
+            margin: 0 0 5px 0;
+            color: #004085;
+        }
+        .contact-method p {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 500;
+        }
+        header p{
+            font-weight: bolder ;
+            
+        }
+        nav{
+         justify-content: space-around;
+         list-style-type: none;
+         margin: 0;
+  padding: 10px 20px;
+  background-color: #ffffff; 
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05)
+        }
+        ul li a, nav a {
+  text-decoration: none; 
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
     </style>
-
-    <title>Nala Soo Xiriir</title>
 </head>
 <body>
+
+    <header>
+        <h1>Igala Soo Xiriir Halkaan</h1>
+        <p>Haddii aad qabto wax su'aalo ah ama aad u baahan tahay adeeg IT, si toos ah iigu soo dir fariin</p>
+    </header>
+
     <nav>
-    
-      <a href="index.html">home<img src="pictures/Home.jpg" alt="" width="60" /></a>&nbsp;&nbsp;
-      <a href="About.html">About<img src="pictures/About.jpg" alt="" width="79" /></a>&nbsp;&nbsp;
-      <a href="Service.html">service<img src="pictures/Services.jpg" alt="" width="80" /></a>&nbsp;&nbsp;
-      <a href="Contact.html">Contact<img src="pictures/Contact.jpg" alt="" width="76" /></a>&nbsp;&nbsp;
+        <ul>
+
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
     </nav>
-    <img src="siham.png" alt="" width="300" />
+    
 
-<h1 style="color: palevioletred;">Nala Soo Xiriir</h1>
+    <div class="container">
+        
+        <div class="contact-box">
+            <h1>Faahfaahinta Xiriirka</h1>
+            <p>Waxaad igala soo xiriiri kartaa mid ka mid ah waddooyinka ay fudud in laguugu jawaabo hoos ku xusan:</p>
 
-<p>Email: freshfarm@gmail.com</p>
-<p>Telefoon: +252 61 0000000</p>
-<p>Goobta: Muqdisho, Soomaaliya</p>
+            <div class="contact-method">
+                <h3>Email-ka Rasmiga Ah</h3>
+                <p>info@portfolio.com</p>
+            </div>
 
-<form>
-    Magaca: <input type="text"><br><br>
-    Email: <input type="email"><br><br>
-    Fariin: <textarea></textarea><br><br>
-    <button>Dir</button>
-</form>
-</main>
-<div><footer>
+            <div class="contact-method">
+                <h3>Xafiiska iyo Goobta</h3>
+                <p>Mogadishu, Banadir, Somalia</p>
+            </div>
 
-    <p>&copy; 2026 Xuquuqdda Web-site Waa Fresh Farm Company</p>
+            <div class="contact-method">
+                <h3>Saacadaha Shaqada</h3>
+                <p>Sabti - Khamiis: 8:00 AM - 5:00 PM</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Portfolio-kayga IT-ga. Dhammaan xuquuqda waa dhowran yihiin.</p>
     </footer>
-</div>
-<
 
 </body>
 </html>
